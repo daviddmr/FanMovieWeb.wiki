@@ -4,6 +4,7 @@
 (Instruções no repositório do projeto)
 
 # Get started #
+1. Clonar o projeto para a sua máquina
 1. Executar o comando "npm install" na raiz do projeto para baixar as dependências necessárias
 (É necessário conexão com a internet)
 1. Executar o comando "node server.js" na raiz do projeto para iniciar o servidor da aplicação.
