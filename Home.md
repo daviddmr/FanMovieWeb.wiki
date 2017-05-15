@@ -13,7 +13,7 @@
 
 # Telas e Features #
 ### Login
-Dedicada para realizar o login na aplicação
+Dedicada para realizar o login na aplicação.
 Só administradores podem realizar login na página administrativa
 
 ![](https://lh6.googleusercontent.com/xmBlYOQaxdIVu8F6c_ceQwBEaweUM8us1sXtYvwpz2g8XpNVQjj6M2-gX9si_6GcXWKT9p51oU6iBGk=w1366-h638)
